@@ -2,8 +2,7 @@
 
 ## Etape 1 : allumer l'ordinateur
 1. Verifier que l'ordinateur est brancher à la prise de courant ![image du cable RJ45]                             
-<img src="
-.\assets\Images\Cable_RJ45.jpg" alt="">
+<img src=".\assets\Images\Cable_RJ45.jpg" alt="">
 
 2. Appuyer sur le bouton power de l'ordinateur 
  ![image du bouton power]<img src=".\assets\Images\Bouton_Power.jpg" alt="">
