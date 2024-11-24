@@ -8,7 +8,7 @@
  ![image du bouton power]<img src=".\assets\Images\Bouton_Power.jpg" alt="">
 
 ## Etape 2 : Se connecter à l'ordinateur
-1. Utiliser les identifiants fournis pour vous conecter 
+1. Utiliser les identifiants fournis pour vous connecter 
 
 ## Etape 3 : Acceder à un navigateur web
 1. Appuyer sur la touche clavier "windows" 
